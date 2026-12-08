@@ -1,121 +1,113 @@
-[
-   {
-    "icon": "Blog",
-    "name": "博客",
-    "link": "https://skyblog-dju.pages.dev/"
-  }, 
-    {
-    "icon": "BookReader",
-    "name": "图床",
-    "link": "https://imgbed.stimi.cc.cd/"
-  },
-     {
-    "icon": "LaptopCode",
-    "name": "html2links",
-    "link": "https://html2links.pages.dev/"
-  }, 
-    {
-    "icon": "LaptopCode",
-    "name": "oiio导航",
-    "link": "https://oiio-nav.pages.dev/"
-  },
-  {
-    "icon": "Compass",
-    "name": "X主页",
-    "link": "https://so.13145219.xyz/"
-  },
-  {
-    "icon": "Blog",
-    "name": "qualitytools",
-    "link": "https://qualitytools.pages.dev/"
-  {
-    "icon": "Blog",
-    "name": "bing壁纸",
-    "link": "https://bing-27y.pages.dev/"
-  },   
-  {
-    "icon": "Compass",
-    "name": "libre-tv",
-    "link": "https://libre-tv.zhixiaotx.de5.net/"
-  },
-  {
-    "icon": "BookReader",
-    "name": "小马影视",
-    "link": "https://xmys-a8l.pages.dev/"
-  },  
-  {
-    "icon": "Blog",
-    "name": "pansou",
-    "link": "https://pansou-web-1iu.pages.dev/"
-  },
-  {
-    "icon": "Blog",
-    "name": "drugsitenav",
-    "link": "https://drugsitenav.pages.dev/"
-  },  
-  {
-    "icon": "CompactDisc",
-    "name": "ai-navigator",
-    "link": "https://ai-navigator.wasmer.app/"
-  }, 
-  {
-    "icon": "Quran",
-    "name": "储物间",
-    "link": "https://cwj.pages.dev/"
-  },
-  {
-    "icon": "BookReader",
-    "name": "lib",
-    "link": "https://lib-6z1.pages.dev/"
-  },    
-  {
-    "icon": "HouseUser",
-    "name": "drugnavs",
-    "link": "https://drugnavs.pages.dev/"
-  },
-  {
-    "icon": "Podcast",
-    "name": "drugnav",
-    "link": "https://drugnav.pages.dev/"
-  },
-  {
-    "icon": "Book",
-    "name": "allfordrug",
-    "link": "https://allfordrug.pages.dev/"
-  },
-  {
-    "icon": "Fire",
-    "name": "drugsites",
-    "link": "https://drugsites.pages.dev/"
-  },
-  {
-    "icon": "Fan",
-    "name": "drugsite",
-    "link": "https://drugsite.pages.dev/"
-  },
-  {
-    "icon": "PaperPlane",
-    "name": "jubt",
-    "link": "https://lbt-dnw.pages.dev/"
-  },
-    {
-    "icon": "LightbulbRegular",
-    "name": "iptvindex-1",
-    "link": "https://iptvindex-new.13145219.xyz/"
-  },
-  {
-    "icon": "Cloud",
-    "name": "pan",
-    "link": "https://pan.vercel.de5.net/"
-  },
-    {
-    "icon": "Link",
-    "name": "notemark",
-    "link": "https://notemark.13145219.xyz/"
-  },
-    {
-    "icon": "Link",
-    "name": "webdesk-pro",
-    "link": "https://webdesk-pro.13145219.xyz/"
-  }
-]
+[{
+        "icon": "Blog",
+        "name": "博客",
+        "link": "https://skyblog-dju.pages.dev/"
+    }, {
+        "icon": "BookReader",
+        "name": "图床",
+        "link": "https://imgbed.stimi.cc.cd/"
+    }, {
+        "icon": "LaptopCode",
+        "name": "html2links",
+        "link": "https://html2links.pages.dev/"
+    }, {
+        "icon": "LaptopCode",
+        "name": "oiio导航",
+        "link": "https://oiio-nav.pages.dev/"
+    }, {
+        "icon": "Compass",
+        "name": "X主页",
+        "link": "https://so.13145219.xyz/"
+    }, {
+        "icon": "Blog",
+        "name": "qualitytools",
+        "link": "https://qualitytools.pages.dev/" {
+            "icon": "Blog",
+            "name": "bing壁纸",
+            "link": "https://bing-27y.pages.dev/"
+        },
+        {
+            "icon": "Compass",
+            "name": "libre-tv",
+            "link": "https://libre-tv.zhixiaotx.de5.net/"
+        },
+        {
+            "icon": "BookReader",
+            "name": "小马影视",
+            "link": "https://xmys-a8l.pages.dev/"
+        },
+        {
+            "icon": "Blog",
+            "name": "pansou",
+            "link": "https://pansou-web-1iu.pages.dev/"
+        },
+        {
+            "icon": "Blog",
+            "name": "drugsitenav",
+            "link": "https://drugsitenav.pages.dev/"
+        },
+        {
+            "icon": "CompactDisc",
+            "name": "ai-navigator",
+            "link": "https://ai-navigator.wasmer.app/"
+        },
+        {
+            "icon": "Quran",
+            "name": "储物间",
+            "link": "https://cwj.pages.dev/"
+        },
+        {
+            "icon": "BookReader",
+            "name": "lib",
+            "link": "https://lib-6z1.pages.dev/"
+        },
+        {
+            "icon": "HouseUser",
+            "name": "drugnavs",
+            "link": "https://drugnavs.pages.dev/"
+        },
+        {
+            "icon": "Podcast",
+            "name": "drugnav",
+            "link": "https://drugnav.pages.dev/"
+        },
+        {
+            "icon": "Book",
+            "name": "allfordrug",
+            "link": "https://allfordrug.pages.dev/"
+        },
+        {
+            "icon": "Fire",
+            "name": "drugsites",
+            "link": "https://drugsites.pages.dev/"
+        },
+        {
+            "icon": "Fan",
+            "name": "drugsite",
+            "link": "https://drugsite.pages.dev/"
+        },
+        {
+            "icon": "PaperPlane",
+            "name": "jubt",
+            "link": "https://lbt-dnw.pages.dev/"
+        },
+        {
+            "icon": "LightbulbRegular",
+            "name": "iptvindex-1",
+            "link": "https://iptvindex-new.13145219.xyz/"
+        },
+        {
+            "icon": "Cloud",
+            "name": "pan",
+            "link": "https://pan.vercel.de5.net/"
+        },
+        {
+            "icon": "Link",
+            "name": "notemark",
+            "link": "https://notemark.13145219.xyz/"
+        },
+        {
+            "icon": "Link",
+            "name": "webdesk-pro",
+            "link": "https://webdesk-pro.13145219.xyz/"
+        }]
