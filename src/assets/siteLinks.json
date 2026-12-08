@@ -24,7 +24,10 @@
     "name": "X主页",
     "link": "https://so.13145219.xyz/"
   },
-
+  {
+    "icon": "Blog",
+    "name": "qualitytools",
+    "link": "https://qualitytools.pages.dev/"
   {
     "icon": "Blog",
     "name": "bing壁纸",
@@ -114,5 +117,5 @@
     "icon": "Link",
     "name": "webdesk-pro",
     "link": "https://webdesk-pro.13145219.xyz/"
-  }  
+  }
 ]
